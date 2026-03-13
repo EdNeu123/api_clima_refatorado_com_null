@@ -1,0 +1,13 @@
+# Dart
+.dart_tool/
+.packages
+pubspec.lock
+build/
+
+# Ambiente
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml

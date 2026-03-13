@@ -1,0 +1,16 @@
+name: api_clima
+description: API REST de clima em Dart com Null Safety.
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  path: ^1.9.0
+  http: ^1.6.0
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
